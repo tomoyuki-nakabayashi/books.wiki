@@ -1,4 +1,4 @@
-# [Deep Learning (日本語翻訳版）](http://www.deeplearningbook.me/)
+# [Deep Learning](http://www.deeplearningbook.org/)
 
 対象読者は、大学生 or ソフトウェア技術者でDeep Learningを今すぐ使えるようになる必要がある人。
 
